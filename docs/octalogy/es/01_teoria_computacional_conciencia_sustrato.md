@@ -94,6 +94,9 @@ En la evolución biológica, este teorema sufre una auto-aplicación reflexiva c
 
 **Hipótesis de trabajo:** lo que llamamos conciencia se corresponde, en su raíz cibernética, con **la ejecución en tiempo real de ese modelo de auto-regulación reflexiva**. Es una tesis sobre su función; si esa función basta para la experiencia es la pregunta que la nota de registros deja abierta.
 
+> **Corolario de Autoconciencia Basal (La Falacia del Espejo):**  
+> De esta auto-aplicación del teorema de Conant-Ashby se desprende una consecuencia inmediata que disuelve un malentendido crónico en ciencia cognitiva, etología e inteligencia artificial: **todo regulador homeostático autónomo posee necesariamente un *Self-Model* y es, en el plano funcional, autoconsciente (*self-aware*)**. Cuando filósofos o investigadores de IA ponen en duda si animales de altísima complejidad cognitiva —como los delfines o los cefalópodos— son *self-aware*, cometen el error categorial de confundir la posesión de un auto-modelo con una habilidad visuomotora específica de alto nivel: el **reconocimiento especular óptico** ante un espejo plano (Gallup, 1970) o la narración verbal. Sin embargo, ningún organismo vivo sobreviviría un solo minuto sin distinguir computacionalmente entre el *Yo* y el *No-Yo* (*Markov Blanket* metabólico e inmunitario) y entre las perturbaciones sensoriales generadas por sus propios actuadores frente a las impuestas por el entorno (*descarga corolaria* o *copia eferente*; von Holst & Mittelstaedt, 1950). Como se demuestra en el [Volumen VII](07_la_celula_unidad_basica_conciencia.md) (§2.2), el *self-awareness* no es un privilegio binario del córtex primate, sino un gradiente continuo de resolución del auto-modelo que nace con la primera célula viva.
+
 ---
 
 ## 3. La Anatomía Somática: El Par Acoplado $(R \leftrightarrow P_m)$

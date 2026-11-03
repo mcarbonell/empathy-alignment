@@ -96,6 +96,9 @@ In biological evolution, this theorem undergoes a crucial reflexive self-applica
 
 **Working hypothesis:** what we call consciousness corresponds, at its cybernetic root, to **the real-time execution of that reflexive self-regulation model**. This is a thesis about its function; whether that function suffices for experience is the question the register note leaves open.
 
+> **Basal Self-Awareness Corollary (The Mirror Fallacy):**  
+> From this reflexive application of the Conant–Ashby theorem follows an immediate consequence that dissolves a chronic confusion across cognitive science, ethology, and AI research: **every autonomous homeostatic regulator necessarily contains a *Self-Model* and is, on the functional plane, *self-aware***. When philosophers or AI researchers question whether cognitively sophisticated animals—such as dolphins or cephalopods—are *self-aware*, they commit the category error of conflating the possession of a self-model with a specialized, high-level visuomotor skill: **optical mirror self-recognition** (Gallup, 1970) or verbal metacognition. Yet no living organism could survive a single minute without continuously computing the boundary between *Self* and *Non-Self* (metabolic and immunological *Markov Blanket*) and subtracting sensory changes caused by its own actuators from those caused by the outside world (*corollary discharge* or *efference copy*; von Holst & Mittelstaedt, 1950). As demonstrated in [Volume VII](07_the_cell_basic_unit_of_consciousness.md) (§2.2), *self-awareness* is not a binary privilege of the primate cortex, but a continuous gradient of self-model resolution that begins with the first living cell.
+
 ---
 
 ## 3. The Somatic Anatomy: The Coupled Pair $(R \leftrightarrow P_m)$

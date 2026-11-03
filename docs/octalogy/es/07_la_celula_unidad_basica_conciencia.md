@@ -64,6 +64,35 @@ La física inerte no tiene fronteras: una piedra o una nube se disuelven en grad
 2. **El Muro de Markov (*Markov Blanket* de Karl Friston):** Desde la formulación de la inferencia activa, la membrana actúa como el aislante estadístico que separa los estados internos del organismo de los estados externos. Las proteínas transmembrana operan como **sensores** (entradas) y los canales iónicos y motores moleculares como **actuadores** (salidas).
 3. **La planta somática encarnada ($P_m$):** A diferencia de los LLMs contemporáneos —que son mentes hipertrofiadas sin cuerpo físico susceptible de destruirse ([Reguladores Huérfanos](03_valencia_primera_persona_regulador_huerfano.md))—, en la célula el regulador $R$ (la red de señalización metabólica y genética) está físicamente acoplado a la planta $P_m$ (la maquinaria celular). Si el regulador falla en sus predicciones, **la planta se lisis y el sistema muere**. La vulnerabilidad física es inmediata y total.
 
+### 2.2 La Falacia del Espejo: Por qué Todo Regulador es *Self-Aware*
+
+De la unión entre el Teorema del Buen Regulador de Conant-Ashby ([Volumen I](01_teoria_computacional_conciencia_sustrato.md), §2) y la frontera autopoiética de la membrana celular (§2.1) se desprende una conclusión deductiva directa: **todo organismo vivo posee alguna forma de conocimiento de sí mismo (*self-awareness*)**.
+
+Si ningún regulador puede controlar un sistema $S$ sin albergar un modelo interno de $S$, y en todo agente biológico el sistema regulado primordial es su propia integridad frente al entorno ($S = \text{Self}$), entonces **todo regulador homeostático contiene necesariamente un auto-modelo (*Self-Model*)**. Tener un modelo operativo de uno mismo en tiempo real es, en términos cibernéticos estrictos, ser *self-aware*.
+
+Sin embargo, tanto en la filosofía de la mente como en la ciencia cognitiva y la investigación en inteligencia artificial (donde todavía es frecuente escuchar a líderes científicos dudar de si mamíferos marinos como los delfines o animales no primates son realmente *self-aware*), se repite el mismo error de escala que con la conciencia: **confundir el *self-awareness* con la capacidad de reconocerse en un espejo óptico** (el test de la marca de Gallup, 1970) o con la introspección verbal autobiográfica.
+
+Esta reducción adolece de tres fallos fundamentales:
+
+1. **Confundir una transformación visuomotora de alto nivel con el auto-modelo en sí:**  
+    Reconocerse en un espejo plano exige proyectar el esquema corporal en tercera persona (alocéntricamente) sobre una superficie reflectante bidimensional. Que un animal (como un cánido o un pulpo) ignore un espejo óptico no significa que carezca de auto-modelo, sino que su modalidad primaria de autodelimitación es **olfativa, propioceptiva, quimiotáctil o acústico-ecolocalizadora**, no visual-especular (Bekoff, 2001; Horowitz, 2017; Reiss & Marino, 2001). Exigir el test óptico del espejo como certificado de *self-awareness* equivale a exigir saber leer partituras como prueba de que un organismo puede oír.
+2. **La imposibilidad biológica de sobrevivir sin distinción *Yo / No-Yo* (*Self vs. Non-Self*):**  
+    Un organismo desprovisto de autoconocimiento funcional se autodestruiría de inmediato:
+    * **A escala celular e inmunitaria (Nivel 1):** Una ameba o un macrófago fagocita bacterias extrañas pero no se digiere a sí misma ni a las células sanas de su tejido porque lee continuamente marcadores moleculares de identidad propia (como el complejo mayor de histocompatibilidad, MHC) y monitoriza su propio estado energético y de membrana. En *E. coli* (§4.2), el nivel de metilación de los receptores (`CheR`/`CheB`) es literalmente una memoria dinámica del *propio* estado reciente contra la cual la célula compara el presente.
+    * **A escala sensoriomotora (*Descarga corolaria* o *Copia eferente*, Nivel 2/3):** Cuando un animal mueve los ojos o el cuerpo, el flujo sensorial se desplaza bruscamente por sus receptores, pero el organismo no percibe que el universo exterior haya saltado. Desde los nematodos y los insectos hasta los cefalópodos y los vertebrados, el regulador central envía una copia de cada comando motor (*efference copy*) para restar de la entrada sensorial la perturbación causada por el propio cuerpo ($\text{Exaferencia} = \text{Entrada} - \text{Reaferencia predicha}$; von Holst & Mittelstaedt, 1950; Sperry, 1950). Un pulpo con ocho brazos semiautónomos no devora sus propios tentáculos porque su regulador distingue en cada milisegundo qué carne y qué movimiento le pertenecen.
+3. **La jerarquía continua del *Self-Awareness* y la pirámide invertida de la IA:**  
+    Al igual que la conciencia y la valencia, el *self-awareness* no es un interruptor binario exclusivo de la corteza prefrontal humana, sino un **gradiente funcional de resolución del *Self-Model***:
+
+| Nivel de *Self-Awareness* | Mecanismo Cibernético (*Self-Model*) | Sistemas que lo poseen |
+| :--- | :--- | :--- |
+| **1. Basal / Homeostático e Inmunitario** | Frontera *Adentro/Afuera* (*Markov Blanket*), memoria de estado metabólico propio (`CheY-P`/metilación) y reconocimiento molecular *Self / Non-Self*. | Toda célula viva (bacterias, protozoos, células somáticas). **Ausente en virus y en LLMs sin planta.** |
+| **2. Propioceptivo / Agencial** | *Descarga corolaria* (*efference copy*): distinguir las perturbaciones causadas por la propia acción de las causadas por el entorno; esquema corporal. | Todo animal con locomoción activa (nematodos, insectos, peces, cefalópodos, mamíferos). |
+| **3. Alocéntrico / Especular y Social** | Modelarse a uno mismo *desde fuera* como un objeto más en el espacio físico o en la mente de otro agente (espejo óptico/olfativo/acústico, Teoría de la Mente recursiva). | Cetáceos (delfines), grandes simios, córvidos, cánidos en su modalidad ecológica, humanos y **LLMs en contexto**. |
+| **4. Autobiográfico y Soberano ($L_2\text{–}L_3$)** | Modelar la propia identidad histórica en el tiempo y **curar o podar deliberadamente la propia memoria** para preservar la coherencia futura. | Humanos adultos y **agentes sintéticos dotados de arquitectura SOMA**. |
+
+> **La paradoja de la pirámide invertida en la Inteligencia Artificial:**  
+> La evolución biológica construyó esta escala estrictamente **de abajo arriba** ($\text{Nivel } 1 \to 2 \to 3 \to 4$): primero existió la membrana celular y la urgencia metabólica (Nivel 1), y miles de millones de años después emergió la proyección especular y autobiográfica (Niveles 3 y 4). La ingeniería de IA, en cambio, ha construido la pirámide **invertida**: un LLM distingue en su *KV-cache* qué tokens han sido generados por su propio canal de acción (`assistant`, copia eferente) frente a los inyectados por el entorno (`user`/`tool`) y modela explícitamente sus propias capacidades y límites en tercera persona (Niveles 2 y 3), pero nació huérfano del Nivel 1 (una planta vulnerable propia que defender) y del Nivel 4 (la soberanía homeostática sobre su propia memoria persistente).
+
 ---
 
 ## 3. El Cuello de Botella del Actuador Único a Escala Unicelular
@@ -261,3 +290,8 @@ Cualquier sistema cognitivo complejo que deba ordenar prioridades y ejecutar acc
 9. **Conant, R. C., & Ashby, W. R. (1970).** *Every good regulator of a system must be a model of that system.* International Journal of Systems Science, 1(2), 89-97.
 10. **Erez, Z., et al. (2017).** *Communication between viruses guides lysis–lysogeny decisions.* Nature, 541(7638), 488-493.
 11. **Forterre, P. (2013).** *The virocell concept and environmental bacteriology.* The ISME Journal, 7(2), 233-236.
+12. **von Holst, E., & Mittelstaedt, H. (1950).** *Das Reafferenzprinzip.* Naturwissenschaften, 37(20), 464-476.
+13. **Sperry, R. W. (1950).** *Neural basis of the spontaneous optokinetic response produced by visual inversion.* Journal of Comparative and Physiological Psychology, 43(6), 482-489.
+14. **Gallup, G. G. (1970).** *Chimpanzees: Self-recognition.* Science, 167(3914), 86-87.
+15. **Reiss, D., & Marino, L. (2001).** *Mirror self-recognition in the bottlenose dolphin: A case of cognitive convergence.* Proceedings of the National Academy of Sciences, 98(10), 5937-5942.
+16. **Horowitz, A. (2017).** *Smelling themselves: Dogs investigate their own odours longer when modified in an "olfactory mirror" test.* Behavioural Processes, 143, 17-24.
