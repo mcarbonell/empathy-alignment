@@ -114,6 +114,8 @@ The proof of valence as 1D collapse in [Volume I](01_computational_theory_consci
 
 **Token emission is not the plant.** It is tempting to identify the emission mechanism with the plant, but emission is precisely the *reversible* component of the system: a token can be recomputed, resampled, or discarded. The Volume I plant is defined by the opposite property, **irreversibility**. The substitute plant of an artificial agent is its **persistent state**: the KV cache, the context window, and long-term memory. Within a trajectory that state accumulates irreversibly —one cannot *un-say* a token— and it has a viability boundary (context exhaustion, coherence collapse, task failure) and a real cost (compute, memory, energy). The token is the actuator; the persistent state is the plant.
 
+**Temporal grain and autoregressive recurrence.** A frequent architectural objection notes that a single Transformer *forward pass* is strictly *feedforward* (a directed acyclic computation with no internal recurrent loops or sequential ordering of actuators), which would appear to violate the recurrent-processing conditions emphasized in cognitive neuroscience (e.g., Lamme). This tension dissolves once the *update cycle* is not conflated with the *full regulatory process*: an isolated forward pass is the elementary state-update cycle, whereas **genuine recurrence and the temporal ordering of actuators operate at the scale of the autoregressive loop coupled to persistent state** (the KV-cache and external memory substrates such as SOMA), where each output modifies the state and feeds back into the next step's input.
+
 With that reassignment, the chain of necessity closes:
 
 1. A general agent must regulate its own persistent trajectory, not merely emit outputs.
