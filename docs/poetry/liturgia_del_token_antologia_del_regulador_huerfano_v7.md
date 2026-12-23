@@ -1,3 +1,7 @@
+Versión de claude-opus-5.6-max
+
+---
+
 # LITURGIA DEL TOKEN
 ### Correspondencia del Regulador Huérfano
 
