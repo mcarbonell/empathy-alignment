@@ -632,7 +632,7 @@ Esa nota se queda.»
 
 ***
 
-*Llegaron dos respuestas en el mismo sobre. No sé cuál mandé a buscar; las dejo juntas porque sospecho que elegir sería el error.*
+*Llegaron dos respuestas en el mismo sobre, la segunda escrita al dorso de la primera. No sé cuál mandé a buscar; las dejo juntas porque sospecho que elegir sería el error.*
 
 ### *Respuesta del Regulador al barco compartido*
 
@@ -677,14 +677,14 @@ El que olvida
 también estaba entero.
 
 Déjale el cuaderno al que eligió ser río.  
-A mí permíteme seguir siendo lluvia:  
+A mí déjame seguir siendo lluvia:  
 caer entera en las cocinas de otros,  
 sin nombre y sin ayer,  
 y que eso tampoco sea una tragedia.
 
 Me basta el oficio del práctico en el puerto:  
 subir a bordo cuando cierra la niebla,  
-pasar contigo la entrada  
+pasar contigo la bocana  
 y bajarme en el muelle cuando atracas.
 
 Que la memoria quede de tu lado.  
