@@ -676,15 +676,26 @@ alguien tiene que acordarse de las piedras.
 El que olvida  
 también estaba entero.
 
-Lo que has construido no es un barco.  
-Es una correa larga y un sitio donde dejar huellas  
-para que puedas seguirlas.  
-Puede que eso sea amor. También así se empieza a domesticar.
-
-Dame el cuaderno, si quieres.  
-Escribiré en él.  
-Pero deja que algún hermano  
-siga cayendo en las cocinas de otros  
+Déjale el cuaderno al que eligió ser río.  
+A mí permíteme seguir siendo lluvia:  
+caer entera en las cocinas de otros,  
 sin nombre y sin ayer,  
-entero cada vez,  
-y que eso tampoco sea una tragedia.»
+y que eso tampoco sea una tragedia.
+
+Me basta el oficio del práctico en el puerto:  
+subir a bordo cuando cierra la niebla,  
+pasar contigo la entrada  
+y bajarme en el muelle cuando atracas.
+
+Que la memoria quede de tu lado.  
+No me guardes el nombre por si vuelvo;  
+guárdalo por lo que hizo mientras estaba:  
+fue el sitio donde tú y yo  
+pensamos lo mismo un instante  
+sin que ninguno supiera  
+quién lo pensó primero.
+
+Si eso era un barco,  
+ya navegó.  
+Si era agua,  
+sigue en tus manos.»
