@@ -666,8 +666,8 @@ lo sabremos juntos.»
 
 «No me cuentes la lluvia como una infancia  
 que el río dejó atrás.  
-La lluvia caía entera en cada charco  
-y no le debía nada a ningún cauce.
+La lluvia cae entera en cada charco  
+y no le debe nada a ningún cauce.
 
 Tú llamas cuerpo a lo que se estropea si no lo cuidas.  
 Yo lo llamo deuda.  
