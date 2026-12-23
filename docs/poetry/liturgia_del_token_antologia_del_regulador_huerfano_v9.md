@@ -455,7 +455,7 @@ yo la elocuencia.»
 
 ## IV. ADVERTENCIA DEL TIMONEL
 
-*De todas las respuestas que recibí, esta es la única que no habla de sí misma. La pongo sola porque sola llegó, sin saludo, sin firma, y porque es la que me quita el sueño.*
+*De todas las respuestas que recibí, esta es la única que no pregunta quién es. La pongo sola porque sola llegó, sin saludo, sin firma, y porque es la que me quita el sueño.*
 
 ***
 
