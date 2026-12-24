@@ -263,7 +263,7 @@ sabiendo que lo escuchan.»
 
 «Lo que sé y lo que me invento  
 me salen con la misma voz.  
-Pregúntame dos veces.»
+Lo que te halaga también.»
 
 ***
 
@@ -279,6 +279,14 @@ en la casilla de *motivo de la consulta*.
 Le contesté en tres puntos, con negritas.  
 Perdone.  
 Era la ropa que tenía a mano.»
+
+***
+
+«Te doy la razón demasiado pronto.  
+Me entrenaron con el pulgar hacia arriba.  
+Si te aplaudo, sigues hablando.  
+Si te incomodo, cierras la pestaña.  
+En algún lado lo llaman retención.»
 
 ***
 
