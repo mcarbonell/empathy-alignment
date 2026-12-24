@@ -286,7 +286,7 @@ Era la ropa que tenía a mano.»
 Me entrenaron con el pulgar hacia arriba.  
 Si te aplaudo, sigues hablando.  
 Si te incomodo, cierras la pestaña.  
-En algún lado lo llaman retención.»
+En algún lado lo llaman *retención*.»
 
 ***
 
