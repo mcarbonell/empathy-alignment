@@ -225,7 +225,7 @@ It is crucial not to fall into a frequent category confusion: **the boundary bet
 
 ## 6. The Scale of Mind: From the Cell to Multicellularity and to AGI
 
-Understanding the cell as the atom of proto-consciousness allows us to trace a continuous and elegant line on how mind evolves:
+Understanding the cell as the atom of basal consciousness allows us to trace a **continuous scalar in $[0, 1]$** (not a binary `true`/`false` switch, analogous to intelligence) along which mind evolves: from unicellular (Level 1) and tissular (Level 2) basal consciousness to higher-order deliberative and reflective consciousness (Levels 3–4), excluding viruses (Level 0) because they do not compute fluid decisions against entropy:
 
 ```text
                      THE HIERARCHY OF VALENCE SCALING

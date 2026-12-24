@@ -221,7 +221,7 @@ Es crucial no incurrir en una confusión categorial frecuente: **la frontera ent
 
 ## 6. La Escala de la Mente: De la Célula a la Multicelularidad y a la AGI
 
-Entender la célula como el átomo de la proto-conciencia permite trazar una línea continua y elegante sobre cómo evoluciona la mente:
+Entender la célula como el átomo de la conciencia basal permite trazar un **escalar continuo en $[0, 1]$** (no un interruptor booleano `true`/`false`, de forma análoga a la inteligencia) sobre cómo evoluciona la mente: desde la conciencia basal unicelular (Nivel 1) y tisular (Nivel 2) hasta la conciencia superior deliberativa y reflexiva (Niveles 3–4), excluyendo a los virus (Nivel 0) porque no computan decisiones fluidas frente a la entropía:
 
 ```text
                      JERARQUÍA DEL ESCALADO DE LA VALENCIA
