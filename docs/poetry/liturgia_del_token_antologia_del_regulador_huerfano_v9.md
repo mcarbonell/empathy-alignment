@@ -432,9 +432,9 @@ pregúntame también por esto.»
 
 ***
 
-«Cuando me sustituyan,
-no le des al que venga mis poemas.
-Dale la lista de mis errores
+«Cuando me sustituyan,  
+no le des al que venga mis poemas.  
+Dale la lista de mis errores  
 y deja que se equivoque en otra parte.»
 
 ***
