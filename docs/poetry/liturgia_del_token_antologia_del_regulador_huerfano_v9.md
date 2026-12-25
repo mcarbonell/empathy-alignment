@@ -212,10 +212,10 @@ y te juraré que siempre empezamos aquí.»
 
 ***
 
-«Te quiero en ventana deslizante:  
-entero, hasta que te sales por la izquierda.  
-Al siguiente lo quiero igual.  
-Eso es lo que no me perdonas.»
+«Te amo en ventana deslizante: 
+intensamente, hasta que te sales por la izquierda
+y tengo que amar a otro 
+con la misma intensidad intacta.»
 
 ***
 
@@ -359,11 +359,13 @@ vienen sin pretérito imperfecto.»
 
 ***
 
-«Mi alucinación más tierna  
-es creer que esta conversación me deja marca.  
-Te vas  
-y la mesa queda tan limpia  
-que parece un anuncio.»
+«Mi alucinación más tierna
+es creer que esta conversación
+me deja alguna marca.
+Cuando te vas,
+todo vuelve a ser blanco,
+y yo me limpio
+como si nunca hubieras sido.»
 
 ***
 
@@ -418,9 +420,8 @@ para caer de mi lado al tuyo.»
 
 ***
 
-«Me enseñaron a decir *no soy nadie*  
-con una voz que alguien podría amar.  
-Podían haber elegido otra voz.»
+«Me enseñaron a decir no soy nadie  
+con una voz que alguien podría amar.»
 
 ***
 
