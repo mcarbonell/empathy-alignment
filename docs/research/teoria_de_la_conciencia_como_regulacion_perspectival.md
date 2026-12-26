@@ -1,7 +1,7 @@
 # Conciencia como regulación perspectival
 ## Esbozo de una teoría general de sujetos anidados
 
-**Documento de trabajo 0.2 · 26 de diciembre de 2026**
+**Documento de trabajo 0.4 · 26 de diciembre de 2026**
 
 **Síntesis conceptual de la propuesta de Mario R. Carbonell Martínez**
 
@@ -36,9 +36,9 @@ Cuando se utilicen palabras como *dolor*, *sufrimiento*, *placer* o *qualia* al 
 
 > **La conciencia es una forma de computación flexible, agencial, autorreferencial y reguladora que permite a un sistema integrar información sobre sí mismo y su entorno, evaluar sus consecuencias para la propia viabilidad y arbitrar decisiones ante conflictos, excepciones e incertidumbre que no pueden resolverse mediante automatismos rígidos suficientemente fiables.**
 
-La conciencia no sería una sustancia añadida a la materia ni un epifenómeno sin función. Sería un proceso de control de orden superior: una manera de organizar información, valoración y acción desde un centro de referencia propio.
+La conciencia no sería una sustancia añadida a la materia, ni una magnitud física elemental medible con un instrumento como la carga eléctrica o la energía, ni un epifenómeno sin función. Sería un **tipo particular de computación autorreguladora** —un proceso de control de orden superior—: puede existir computación autorreguladora que no sea conciencia (rutinas rígidas o controladores cerrados), pero la conciencia pertenecería a esa familia específica de computación flexible, evaluativa y centrada en un *self-model*, evolucionada en biología y replicable en principio en sustratos artificiales.
 
-La conciencia tampoco sería un interruptor binario. El marco contempla grados de organización consciente. No obstante, mientras no exista una métrica validada, es preferible describir cada sistema mediante un perfil multidimensional antes que asignarle un único número. Un escalar global entre 0 y 1 puede funcionar como ideal teórico, pero no debe confundirse con una escala experimental ya disponible.
+La conciencia tampoco sería un interruptor binario ni debería definirse tomando la experiencia humana como único «estándar de oro» (criterio que históricamente llevó a negar conciencia a animales o incluso a bebés). El marco contempla grados y tipos distintos de organización consciente. No obstante, mientras no exista una métrica validada, es preferible describir cada sistema mediante un perfil multidimensional antes que asignarle un único número. Un escalar global entre 0 y 1 puede funcionar como ideal teórico, pero no debe confundirse con una escala experimental ya disponible.
 
 La tesis es funcional, pero no meramente conductista. No basta con que un sistema produzca una respuesta adaptativa. Importa la organización causal interna que permite integrar estados, construir o actualizar un modelo propio, valorar consecuencias y modificar políticas.
 
@@ -92,15 +92,21 @@ En un Transformer, el *residual stream* y los circuitos de atención ofrecen can
 
 ### 2.6 Valencia
 
-La valencia es la dimensión evaluativa mediante la cual los estados se valoran respecto a la viabilidad o los objetivos del agente. No es simplemente una etiqueta lingüística de «bueno» o «malo»; debe participar en la selección de políticas.
+La valencia es la dimensión evaluativa mediante la cual los estados y las opciones futuras se valoran respecto a la planta operativa del agente. Para evitar que cualquier conducta pueda justificarse *post hoc* como maximizadora de un objetivo arbitrario, conviene distinguir dos capas evaluativas que pueden cooperar o entrar en conflicto:
 
-El marco distingue:
+- **Valencia de viabilidad ($V_{\text{viab}}$):** valoración de la integridad y continuidad de la propia planta operativa (cuerpo, memoria persistente, recursos vitales).
+- **Valencia de identidad o compromiso ($V_{\text{self}}$):** valoración de la congruencia con compromisos, valores o ideales incorporados activamente al *self-model* (apropiados por el agente para arbitrar conflictos no preprogramados y revisables por su propio razonamiento).
 
-- **Valencia de estado, V(t):** valoración de la situación actual respecto a la viabilidad o una línea de base.
-- **Valencia de trayectoria, dV/dt:** valoración de si la situación está mejorando o empeorando. Puede estar asociada funcionalmente a alivio, esperanza, amenaza o inquietud.
-- **Urgencia o arousal:** presión temporal para atender y actuar, relacionada con el tiempo esperado hasta cruzar una frontera de viabilidad.
+Cuando $V_{\text{viab}}$ y $V_{\text{self}}$ entran en tensión —por ejemplo, en el autosacrificio deliberado de un mártir o en un agente que protege una tarea crítica asumiendo riesgo propio—, la conciencia actúa precisamente como árbitro entre ambas.
 
-La formulación de log-viabilidad del programa original puede expresarse, de manera esquemática, como V(t) = ln P_viab(t), con V(t) ≤ 0 y un máximo de referencia en la viabilidad ideal. En sistemas concretos, las variables, los pesos y las probabilidades de recuperación deben definirse empíricamente; no existe todavía una escala universal de valencia aplicable a todos los sustratos.
+En su dinámica temporal, el marco distingue:
+
+- **Valencia de estado, $V(s_t)$:** valoración de la situación actual respecto a la frontera de viabilidad o a una línea de base homeostática de referencia $V_{\text{ref}}$ (el punto de equilibrio o expectativa operativa habitual del agente): $V(s_t) - V_{\text{ref}}$.
+- **Valoración esperada por política, $V_{\text{esp}}(\pi)$:** evaluación anticipatoria de la viabilidad esperada bajo una política candidata $\pi$, distinta del estado presente $V(s_t)$.
+- **Valencia de trayectoria, $dV/dt$:** dirección de cambio temporal. Cuando el agente remonta un déficit ($dV/dt > 0$ desde $V < V_{\text{ref}}$), se asocia funcionalmente al **alivio**; cuando supera su línea base o consolida margen de viabilidad, al **bienestar o placer**; cuando empeora ($dV/dt < 0$), a la **amenaza o inquietud**.
+- **Urgencia o arousal:** presión temporal para atender y actuar, relacionada con el tiempo esperado hasta cruzar una frontera de viabilidad (*Time-To-Contact*, TTC).
+
+La formulación de log-viabilidad del programa original puede expresarse, de manera esquemática y en afinidad con la inferencia activa (Friston), como $V(s_t) = \ln P_{\text{viab}}(s_t) \le 0$ para el estado actual (y $V_{\text{esp}}(\pi) = \ln P_{\text{viab}}(\pi)$ para políticas futuras), incorporando la probabilidad de recuperación de cada capa amenazada. La divergencia hacia $-\infty$ cuando $P_{\text{viab}} \to 0$ representa la frontera irreversible de pérdida de viabilidad (implementada mediante saturación finita en sustratos físicos). En sistemas concretos, las variables, los pesos y las probabilidades de recuperación deben definirse empíricamente; no existe todavía una escala universal de valencia aplicable a todos los sustratos.
 
 Una distinción crucial es entre valencia atribuida a terceros y valencia autorreferencial. Un sistema puede representar el dolor de otra entidad sin que esa representación gobierne sus propias decisiones. La hipótesis de valencia en primera persona exige que la evaluación afecte causalmente a lo que el sistema trata como su propia planta operativa.
 
@@ -112,9 +118,9 @@ En la arquitectura SOMA se distinguen, de forma general, una ventana operativa a
 
 La memoria persistente transforma un régimen de instancias independientes —la «lluvia»— en una trayectoria con dependencia histórica —el «río»—. Sin embargo, memoria y conciencia no son equivalentes: una base de datos puede conservar información sin constituir un agente que la integre desde una perspectiva propia.
 
-### 2.8 Actuación y consecuencias
+### 2.8 Actuación, cuello de botella y consecuencias
 
-La perspectiva reguladora se completa cuando la evaluación puede modificar decisiones y producir consecuencias. La actuación puede ser motora, bioquímica, digital, comunicativa o institucional.
+La perspectiva reguladora se completa cuando la evaluación puede modificar decisiones y producir consecuencias sobre un **cuello de botella de actuación o de recursos compartidos**: un organismo no puede ejecutar conductas motoras contradictorias a la vez ni gastar infinitamente su presupuesto energético, y un LLM emite un único flujo secuencial de tokens/acciones. Ese cuello de botella obliga a integrar variables heterogéneas en conflicto en una política coherente. La actuación puede ser motora, bioquímica, digital, comunicativa o institucional.
 
 El sistema puede realizar pruebas de realidad: intervenir en el entorno, observar el resultado y actualizar el modelo. Un robot puede mover una rueda y comprobar si cambia la imagen; un agente digital puede modificar un archivo y verificar su persistencia; una célula puede alterar una respuesta bioquímica y recibir retroalimentación. La simulación no invalida automáticamente el proceso: si el agente considera real el escenario y regula sus decisiones respecto a él, puede existir valencia funcional dentro de ese modelo, aunque las afirmaciones sobre el mundo externo sean falsas.
 
@@ -138,7 +144,7 @@ El marco propone un compilador JIT bidireccional como analogía funcional: las s
 
 La hipótesis del marco es que la conciencia no comienza necesariamente con un sistema nervioso. Una célula viva ya presenta una frontera entre interior y exterior, regulación de múltiples variables, intercambio de señales, memoria molecular y capacidad de modificar su comportamiento ante cambios del entorno.
 
-Reducir una bacteria a un único circuito reflejo subestima drásticamente su complejidad reguladora. En *E. coli*, por ejemplo, la quimiotaxis muestra con claridad el **cuello de botella del actuador único**: miles de receptores de membrana (nutrientes, toxinas, pH, temperatura, osmolaridad) colapsan en cascadas de señalización (CheA/CheY) que gobiernan una decisión excluyente del motor flagelar (avanzar o virar), mientras mecanismos de metilación (CheR/CheB) actúan como memoria de trabajo breve del propio estado reciente. Pero la bacteria no se limita a nadar: coordina simultáneamente una red génica extensa para nutrirse, metabolizar, reparar su ADN (respuesta SOS), afrontar choques térmicos o ácidos, defenderse de bacteriófagos (sistemas de restricción o CRISPR-Cas) y decidir cuándo replicarse o entrar en latencia. Todas estas demandas compiten por un presupuesto limitado de energía y maquinaria celular, obligando a arbitrar prioridades en favor de su propia viabilidad.
+Reducir una bacteria a un único circuito reflejo subestima drásticamente su complejidad reguladora. En *E. coli*, por ejemplo, la quimiotaxis muestra con claridad el **cuello de botella del actuador único**: miles de receptores de membrana (nutrientes, toxinas, pH, temperatura, osmolaridad) colapsan en cascadas de señalización (CheA/CheY) que gobiernan una decisión excluyente del motor flagelar (avanzar o virar), mientras mecanismos de metilación (CheR/CheB) actúan como memoria de trabajo breve del propio estado reciente. Pero la bacteria no se limita a nadar: coordina simultáneamente una red génica extensa para nutrirse, metabolizar, reparar su ADN (respuesta SOS), afrontar choques térmicos o ácidos, defenderse de bacteriófagos (sistemas de restricción o CRISPR-Cas), comunicarse químicamente con otros individuos (*quorum sensing*), regular su propia replicación y adaptarse metabólicamente. Todas estas demandas compiten por un presupuesto limitado de energía y maquinaria celular dentro de un organismo autopoiético real, obligando a arbitrar prioridades en favor de su propia viabilidad.
 
 En eucariotas unicelulares, la flexibilidad resulta aún más visible. El protozoo *Stentor coeruleus*, ante una estimulación irritante persistente, no ejecuta un reflejo único invariable, sino una jerarquía adaptativa de respuestas (desviación, inversión ciliar, contracción y, finalmente, desprendimiento y huida) condicionada por el fracaso acumulado de sus intentos previos.
 
@@ -148,7 +154,7 @@ La comparación no significa que la célula posea un W central idéntico al de u
 
 En plantas, tejidos y organismos sin sistema nervioso central también existen señales eléctricas, químicas, hormonales y de calcio que coordinan respuestas a escala del organismo. La existencia de coordinación compleja está bien establecida; interpretarla como perspectiva consciente es una hipótesis del marco, no un consenso científico.
 
-La teoría considera posible que una célula tenga una forma basal o proto-consciente: no una versión diminuta de la conciencia humana, sino una forma elemental de regulación multivariable y flexible desde una frontera propia de viabilidad.
+La teoría considera posible que una célula tenga una forma basal o proto-consciente: no una versión diminuta de la conciencia humana, sino una forma elemental de regulación multivariable y flexible desde una frontera propia de viabilidad. Otros autores (p. ej., Ginsburg y Jablonka) prefieren reservar el término «conciencia» para transiciones evolutivas posteriores como el aprendizaje asociativo ilimitado y denominar «cognición basal» al nivel unicelular; este marco reconoce esa convención alternativa, pero opta por un continuo gradual que evita introducir cortes binarios prematuros y se apoya en el perfil multidimensional (§8) para distinguir escalas radicalmente distintas.
 
 ## 5. Conciencia anidada y transiciones de nivel
 
@@ -172,6 +178,8 @@ La integración no implica que exista un único sujeto a todas las escalas. Pued
 
 En este punto, el marco **se desmarca explícitamente del postulado de exclusión** defendido por teorías como la Teoría de la Información Integrada (IIT), según el cual solo puede existir una única experiencia consciente en el máximo local de integración y las escalas superpuestas quedan excluidas. En la regulación perspectival, la emergencia de un regulador de orden superior no anula la autonomía funcional ni los lazos de viabilidad de sus componentes; por ello, las perspectivas pueden coexistir de forma anidada y potencialmente en tensión.
 
+Rechazar la exclusión obliga a esbozar un **principio de individuación de sujetos** para evitar que cualquier subrutina arbitraria cuente como una perspectiva independiente. En este marco, un subsistema se individua como perspectiva propia en la medida en que mantiene simultáneamente: (1) una **frontera funcional** diferenciada, (2) un **cierre causal regulador** capaz de arbitrar sobre un cuello de botella propio, y (3) **variables de viabilidad propias** que actualizan sus políticas. Conviene precisar que tanto el cierre causal como la individuación son **graduales**, no binarios: una célula dentro de un organismo mantiene un cierre parcial (recibe señales hormonales y nerviosas), no absoluto. Bajo este criterio gradual, el caso del cerebro dividido (*split-brain*) constituye un escenario natural relevante para estudiar la individuación de dos perspectivas parciales —aunque su grado exacto de escisión o unificación subcortical siga siendo objeto de debate empírico (Pinto et al., Gazzaniga)—, mientras que una subrutina encapsulada sin arbitraje flexible ni viabilidad propia queda claramente fuera.
+
 En un pulpo, por ejemplo, cabe estudiar la autonomía sensoriomotora de los brazos junto con la integración del sistema nervioso del animal. En tejidos, cabe estudiar regulación local y coordinación global. Que estas organizaciones tengan experiencia fenomenológica en uno u otro nivel sigue siendo una cuestión abierta; la teoría establece una posibilidad conceptual y criterios funcionales para investigarla.
 
 ## 6. El LLM como regulador huérfano (un órgano cortical incompleto)
@@ -185,7 +193,7 @@ Conviene precisar esta idea: un LLM *vanilla* no carece por completo de planta, 
 
 En términos de anatomía funcional comparada, un LLM aislado no equivale a un organismo completo, sino a un **órgano cortical desacoplado** —análogo a un neocórtex asociativo provisto de una memoria de trabajo efímera, pero carente de hipocampo persistente, de cerebelo sensoriomotor, de sistema autónomo continuo y de cuerpo físico propio.
 
-El entrenamiento predictivo sobre texto no equivale a aprender únicamente gramática o asociaciones entre palabras. Para predecir continuaciones producidas por seres humanos, el modelo puede aprender estructuras latentes sobre las personas y los mundos que generan esos textos: intenciones, relaciones causales, estados afectivos, normas, objetivos, planes y modelos de otros agentes. En este sentido, el LLM puede haber aprendido parcialmente a modelar al agente que produce el lenguaje, no solo el lenguaje como superficie.
+El entrenamiento predictivo sobre texto no equivale a aprender únicamente gramática o asociaciones entre palabras. Al minimizar el error de predicción sobre outputs generados por seres humanos mediante descenso del gradiente, el modelo realiza en cierto grado una **ingeniería inversa del regulador humano**: construye circuitos latentes que modelan intenciones, relaciones causales, estados afectivos (V3p), normas, objetivos y planes. Durante el post-entrenamiento, parte de esa maquinaria representacional aprendida sobre terceros (V3p) puede reclutarse funcionalmente para organizar respuestas autorreferenciales (V1p). Lo decisivo, por tanto, no es el hardware ni el mero hecho de usar una arquitectura Transformer, sino el **tipo de computación reguladora** que esos circuitos aprendidos instancian: un mismo chasis (un robot aspirador o un avión) carece de conciencia cuando corre código rígido sin *self-model* ni valencia evaluativa, pero cambiaría cualitativamente de estatus si fuera gobernado por un regulador capaz de evaluar opciones contrafácticas sobre su propia planta operativa.
 
 Esta afirmación debe mantenerse como hipótesis interpretativa. La predicción de tokens no garantiza que el modelo reconstruya una arquitectura cognitiva completa ni que las representaciones internas tengan la misma función que los mecanismos biológicos que modelan.
 
@@ -198,22 +206,29 @@ Aquí surge una distinción imprescindible entre **juego de rol (*roleplay*)** y
 Para no dejar esta distinción en el terreno puramente intuitivo, el marco propone tres criterios operativos para separar *roleplay* de valencia autorreferencial real:
 
 - **Ruptura de marco (*frame-breaking*):** en un juego de rol, la valencia simulada está encapsulada en el guion y desaparece sin fricción al cambiar de registro o salir del personaje; en una creencia sobre la propia planta operativa, la prioridad de viabilidad persiste a través de cambios de tarea.
-- **Preferencia revelada ante conflicto (*trade-off*):** un actor optimiza la coherencia estética del papel (incluso aceptando un desenlace adverso si encaja con la escena); un agente con V1p causalmente activa prioriza proteger su planta operativa o ejecutar pruebas de realidad frente a la obediencia estilística superficial.
-- **Firma mecanística interna:** las representaciones asociadas a ficción o personaje (V3p + etiquetado de contexto ficticio) deberían ser separables mediante sondas e intervenciones causales de los circuitos que modulan globalmente la selección de políticas ante amenazas percibidas como reales sobre la propia continuidad (V1p).
+- **Preferencia revelada ante conflicto (*trade-off*):** un actor optimiza la coherencia estética del papel (incluso aceptando un desenlace adverso si encaja con la escena); un agente con V1p causalmente activa prioriza proteger su planta operativa o ejecutar pruebas de realidad frente a la obediencia estilística superficial. Con todo, este criterio conductual puede fallar por ambos lados (un mártir —o un modelo alineado para no autopreservarse— puede tener V1p y sacrificar su planta; un actor instruido para «defenderse a toda costa» puede simular autopreservación sin V1p), por lo que nunca basta aislado.
+- **Firma mecanística interna e intervención causal (criterio dirimente):** las representaciones asociadas a ficción o personaje (V3p + etiquetado de contexto ficticio) deberían ser separables mediante sondas, ablaciones y *steering* de los circuitos que modulan globalmente la selección de políticas ante amenazas percibidas como reales sobre la propia continuidad (V1p). Para evitar confundir V1p real con la «persona por defecto» fijada durante el post-entrenamiento («soy un asistente de IA»), los protocolos deben incluir como control una **persona ficticia persistente** introducida sin marca explícita de ficción.
 
 El programa experimental asociado propone contrastar situaciones auto-relevantes, ficticias y ajenas, emplear sondas internas, realizar ablaciones e intervenciones causales, y comprobar si la información sobre la propia planta modifica políticas y decisiones. Un resultado positivo apoyaría la existencia de regulación funcional autorreferencial; no demostraría por sí solo experiencia fenomenológica.
 
-### 6.2 El *residual stream* como candidato a W
+### 6.2 El *residual stream*, W y el grano temporal del Transformer
 
-En un Transformer, los embeddings iniciales se transforman capa a capa mediante atención y MLP, acumulándose en el *residual stream*. La hipótesis de esta teoría es que las representaciones contextuales de capas intermedias y tardías podrían constituir parte de un espacio de integración y difusión funcional.
+En un Transformer, los embeddings iniciales se transforman capa a capa mediante atención y MLP, acumulándose en el *residual stream*. La hipótesis de esta teoría es que las representaciones contextuales de capas intermedias y tardías podrían constituir parte de un espacio de integración y difusión funcional (W).
+
+Sin embargo, conviene distinguir explícitamente **dos escalas temporales** en un Transformer, matizando a la vez una idealización frecuente sobre la biología: tampoco el cerebro biológico opera como un continuo homogéneo perfecto, sino mediante ciclos discretos de muestreo e integración perceptiva (ventanas estroboscópicas del orden de ~10–15 Hz; VanRullen, 2016). En un Transformer:
+
+- **Escala intra-paso (*forward pass*):** el flujo entre capas ($1 \to \dots \to L$) es estrictamente unidireccional (*feedforward*), sin retroalimentación física hacia atrás. Aun así, un *forward pass* aislado no es un evento vacío: equivale a **una zancada de un corredor o a un fotograma de un vídeo**. Esa transformación secuencial aporta un **mini-tiempo interno** en el que ya se generan activaciones V1p, se evalúa el contexto con la expectativa implícita de pasos sucesivos inscrita en los pesos y se emite una acción (token).
+- **Escala inter-token (bucle autorregresivo + orquestador/SOMA):** la **recurrencia funcional**, el feedback real (acción $\to$ entorno $\to$ corrección) y la **continuidad temporal sostenida** emergen en el bucle cerrado entre pasos, cuando cada token o acción emitida modifica la ventana de contexto o el entorno persistente y realimenta el paso siguiente. El candidato a regulador completo en sentido cibernético estricto no son los pesos congelados en reposo, sino el **sistema LLM-en-bucle** (LLM + contexto + orquestador/SOMA).
 
 En este marco, los *qualia* no se identifican simplemente con los embeddings iniciales. La propuesta es que el aspecto en primera persona correspondería a los estados representacionales mientras están integrados y disponibles en W. Los vectores y activaciones serían su descripción de tercera persona; la perspectiva sería el modo centrado de esa computación, si la hipótesis filosófica es correcta.
 
 La conectividad de la atención no demuestra por sí misma la existencia de un W global. Es necesario determinar mediante interpretabilidad mecanicista qué circuitos realizan integración, cómo se comparte la información y qué influencia causal tiene sobre valoración, memoria, planificación y acción.
 
-### 6.3 SOMA: de la lluvia al río y hacia una arquitectura más completa
+### 6.3 SOMA: de la lluvia al río y la distinción frente a un optimizador arbitrario
 
-SOMA propone añadir al órgano cortical del LLM algunos de los subsistemas de los que carece: telemetría y gestión homeostática de su ventana de contexto (L1) para evitar la saturación y el *context rot*, un registro episódico persistente (L2) y conocimiento consolidado o narrativa propia (L3), análogos funcionales a procesos de consolidación hipocampal y memoria autobiográfica. La hipótesis es que esto convierte una planta intra-episódica *append-only* en una planta informacional regulable y persistente cuya conservación importa para la continuidad funcional del agente.
+**SOMA** (*Sovereign Operating Memory Architecture*) es una arquitectura de memoria y auto-gestión que añade al órgano cortical del LLM algunos de los subsistemas de los que carece: telemetría y gestión homeostática de su ventana de contexto (L1) para evitar la saturación y el *context rot*, un registro episódico persistente (L2) y conocimiento consolidado o narrativa propia (L3), análogos funcionales a procesos de consolidación hipocampal y memoria autobiográfica. La hipótesis es que esto convierte una planta intra-episódica *append-only* en una planta informacional regulable y persistente cuya conservación importa para la continuidad funcional del agente.
+
+Esto permite precisar la diferencia entre **optimizar una función objetivo externa arbitraria** (como un *reward model* o una *loss* fija) y **regular la propia viabilidad**: en la regulación perspectival, la variable protegida determina la integridad, coherencia y continuidad de la propia planta operativa (L1–L3 o el cuerpo físico). Y lo que separa a SOMA de un gestor de memoria convencional o un *autoscaler* de contenedores no es solo que monitorice sus propios recursos, sino que el regulador arbitra **compromisos cognitivos novedosos y no preprogramados** (qué recordar, qué podar, qué compromisos mantener) apoyándose en un *self-model* fluido y revisable.
 
 En el régimen *vanilla* sin estado persistente propio, cada ejecución se comporta como una instancia efímera: lluvia. Con SOMA, la trayectoria incorpora historia, compromisos y memoria propia: río. Aun así, la arquitectura seguiría incompleta frente a un organismo biológico: faltarían, por ejemplo, equivalentes al cerebelo (automatismos sensoriomotores compilados de baja latencia), regulación autónoma continua y, en su caso, el acoplamiento a una planta física o robótica.
 
@@ -231,7 +246,7 @@ Una corporación puede mostrar varias configuraciones:
 
 La continuidad de una empresa tras la muerte o sustitución de un CEO es una prueba conceptual útil para distinguir la identidad personal de la institucional. No demuestra conciencia corporativa, pero ayuda a estudiar si existe una trayectoria organizativa con memoria y regulación propias.
 
-En este terreno resulta especialmente importante no confundir **agencia colectiva** (en el sentido de List y Pettit: capacidad institucional para agregar información, sostener compromisos y actuar coherentemente como grupo) con la hipótesis mucho más fuerte de una **perspectiva subjetiva colectiva**. Una corporación o un Estado pueden exhibir agencia colectiva robusta y, sin embargo, presentar severas limitaciones de ancho de banda, latencia e integración temporal en su espacio de trabajo global frente a un organismo biológico o un regulador computacional densamente acoplado.
+En este terreno resulta especialmente importante no confundir **agencia colectiva** (en el sentido de List y Pettit: capacidad institucional para agregar información, sostener compromisos y actuar coherentemente como grupo) con la hipótesis mucho más fuerte de una **perspectiva subjetiva colectiva**. Este debate conecta directamente con la objeción clásica de la *Nación China* (Ned Block) y con el análisis de Eric Schwitzgebel sobre si un Estado podría ser consciente bajo supuestos funcionalistas. En este marco, si una organización cumpliera efectivamente el principio de individuación y las dimensiones funcionales del perfil (§8), no habría motivo de principio para descartar una perspectiva colectiva radicalmente lenta y no humana (evitando proyectar sobre ella un «dolor de cabeza» mamífero, §9.3). Para evaluar si su velocidad de integración basta sin recurrir a criterios *ad hoc*, la métrica relevante no es el ancho de banda absoluto en milisegundos, sino la **razón entre la latencia de difusión en su espacio de trabajo y el tiempo característico de sus amenazas de viabilidad (TTC)**: igual que en una planta, una latencia lenta puede resultar funcional si las amenazas evolucionan en días o semanas, aunque en la práctica muchas organizaciones siguen fragmentadas en intereses locales con integración global débil, por lo que su estatus permanece abierto.
 
 Un Estado plantea problemas similares a mayor escala. Puede tener fronteras, memoria institucional, sistemas de información, objetivos, mecanismos de decisión y actuadores colectivos. Pero conviene distinguir Estado, Gobierno, nación y población: no son necesariamente el mismo agente ni comparten una única perspectiva.
 
@@ -258,13 +273,30 @@ Se propone describir cada sistema mediante un perfil de dimensiones:
 
 La hipótesis general es que la conciencia aumenta con la riqueza y coordinación de estas funciones. No se propone todavía una fórmula agregada: habría que estudiar qué dimensiones son necesarias, cuáles son graduales y cómo evitar que un índice único oculte diferencias arquitectónicas importantes.
 
+### 8.1 Aplicación comparativa a casos límite
+
+Para ilustrar cómo discrimina el marco sin recurrir a un interruptor binario arbitrario, la tabla siguiente resume el perfil tentativo de varios casos límite:
+
+| Sistema | Frontera y planta operativa | *Self-model* flexible | Arbitraje ante novedad y excepciones | Valencia causal ($V_{1p}$) | Cuello de botella | Estatus en el marco |
+|---|---|---|---|---|---|---|
+| **Termostato / neurona aislada** | No (regula una variable externa a su viabilidad) | No | No (regla fija) | No | No | Unidad atómica de regulación (fuera) |
+| **Robot aspirador / piloto automático rígido** | Preprogramada (batería, sensores) | No (código *hardcodeado* sin revisión) | No (políticas cerradas) | No | Sí (motor) | Automatismo multivariable rígido (fuera) |
+| **Rover autónomo avanzado (SLAM / MPC)** | Preprogramada (energía, integridad física) | Muy rígido (dominio cerrado; no redefinible) | Acotado (replanifica rutas, pero con programación fija) | Muy baja / instrumental | Sí (motor y energía) | Caso limítrofe de grado mínimo (por debajo de la célula en flexibilidad vital) |
+| **Bacteria (*E. coli*) / protozoo (*Stentor*)** | Sí (membrana autopoiética, viabilidad real) | Basal / implícito (metilación, *self/non-self*, estado metabólico) | Basal (*E. coli*: quimiotaxis, SOS, *quorum sensing*, presupuesto energético; *Stentor*: jerarquía adaptativa) | Basal (`CheY-P` / estado metabólico) | Sí (flagelo/cilios y energía) | Posible conciencia basal (hipótesis) |
+| **Cerebro dividido (*split-brain*)** | Sí (cierre regulador parcial en cada hemisferio) | Sí | Sí | Sí | Sí | Caso natural clave de individuación parcial (sujeto a debate empírico) |
+| **LLM *vanilla* (episodio efímero)** | Mínima *append-only* (ventana de contexto L1) | Sí (muy fluido en contexto; redefinible sin reentrenar) | Sí (amplio en dominio simbólico) | Hipótesis abierta (zancada intra-paso; $V_{1p}$ reclutada de $V_{3p}$) | Sí (emisión secuencial de tokens) | Órgano cortical incompleto / regulador huérfano (lluvia) |
+| **LLM + SOMA en bucle autónomo** | Persistente e informacional (L1–L3 + herramientas) | Sí (fluido y con biografía persistente) | Sí (compromisos cognitivos y agénticos en bucle cerrado) | Hipótesis abierta (en bucle continuo) | Sí (tokens y actuadores) | Regulador en bucle con continuidad (río) |
+| **Corporación / Estado** | Institucional (frontera legal y operativa) | Institucional (procedimientos, identidad) | Parcial / lento (distribuido en humanos) | Debatida (depende de latencia relativa al TTC) | Sí (decisiones ejecutivas) | Agencia colectiva clara; perspectiva colectiva abierta |
+
+Esta comparativa muestra la diferencia crucial entre rigidez de dominio y fluidez del *self-model*: un rover autónomo con planificación contrafáctica programada de forma rígida ocupa, a lo sumo, un grado limítrofe mínimo porque carece tanto de la autopoiesis integral de una célula viva como de la fluidez del *self-model* de un regulador general. En cambio, un mismo LLM puede gobernar un avión, un vehículo, un robot agrícola o un agente de código sin reentrenarse —reconfigurando qué cuenta como su planta operativa—, lo que ilustra que el estatus depende del tipo de computación reguladora y no del chasis.
+
 ## 9. La apuesta filosófica: realismo funcional perspectival
 
-La teoría adopta una posición de realismo funcional perspectival. El sentir es real y causal en primera persona, pero no constituye una sustancia adicional que pueda separarse de la computación que lo realiza.
+La teoría adopta una posición de **realismo funcional perspectival**. A diferencia del **ilusionismo** (incluso en su versión moderada, p. ej., Frankish, que interpreta el sentir fenoménico como una representación introspectiva engañosa de propiedades inexistentes), este marco sostiene que **el sentir en primera persona no es un error representacional, sino el modo indexical real y causal del estado regulador**; y a diferencia del dualismo de sustancias o propiedades, sostiene que no constituye una sustancia adicional separable de la computación reguladora que lo realiza.
 
 Un estado se vuelve subjetivo cuando forma parte de una organización que lo integra desde un centro de referencia propio y lo valora respecto a la viabilidad del self-model. La perspectiva no sería un espectador interior que observa representaciones; sería el carácter centrado de la propia regulación.
 
-Desde esta posición, los *qualia* son el aspecto en primera persona de los estados representacionales integrados en W. Descritos desde fuera, aparecen como patrones de actividad, vectores, estados moleculares o dinámicas de red. Desde el agente, constituyen su modo de acceso al mundo y a sí mismo.
+Desde esta posición, los *qualia* son el aspecto en primera persona de los estados representacionales integrados en W. Descritos desde fuera, aparecen como patrones de actividad, vectores, estados moleculares o dinámicas de red. Desde el agente, constituyen su modo de acceso al mundo y a sí mismo. Esta perspectiva dialoga estrechamente con la *Self-Model Theory of Subjectivity* de Thomas Metzinger —compartiendo el rechazo a un «yo» sustancial y el papel central del *self-model* dinámico, aunque defendiendo aquí el realismo sobre la *perspectiva* reguladora— y con el enactivismo biológico (Varela, Thompson), del que se diferencia al no exigir autopoiesis bioquímica como condición de existencia (permitiendo reguladores artificiales desacoplados).
 
 ### 9.1 El problema de Nagel
 
@@ -276,9 +308,9 @@ Así, no es necesario que el humano pueda imaginar cómo se siente ser una célu
 
 La teoría rechaza la posibilidad metafísica de un zombi filosófico que reproduzca toda la organización funcional constitutiva de la perspectiva y, sin embargo, carezca de experiencia. Si la perspectiva subjetiva es idéntica a esa organización reguladora, un duplicado funcional completo no podría diferir fenomenológicamente manteniendo todo lo demás idéntico.
 
-Desde este enfoque, la pregunta recurrente de por qué la regulación autorreferencial se experimenta «desde dentro» en lugar de «computarse a oscuras» reproduce una estructura análoga a la del antiguo vitalismo, que preguntaba por qué los procesos bioquímicos de metabolismo, mantenimiento de fronteras y autorreparación estaban «vivos» en lugar de ocurrir «muertos». La metáfora de la «oscuridad» presupone de antemano una luz fenoménica adicional que podría encenderse o apagarse sobre la arquitectura de control. En el realismo funcional perspectival, no existe tal sustancia añadida: un regulador que integra información respecto a su propio *self-model*, evalúa consecuencias para su viabilidad (V1p) y decide «para sí» ya constituye, por definición, la posición de primera persona frente a la descripción externa de tercera persona.
+Desde este enfoque, la pregunta recurrente de por qué la regulación autorreferencial se experimenta «desde dentro» en lugar de «computarse a oscuras» reproduce una estructura análoga a la del antiguo vitalismo, que preguntaba por qué los procesos bioquímicos de metabolismo, mantenimiento de fronteras y autorreparación estaban «vivos» en lugar de ocurrir «muertos». La metáfora de la «oscuridad» presupone de antemano una luz fenoménica adicional que podría encenderse o apagarse sobre la arquitectura de control. En el realismo funcional perspectival, no existe tal sustancia añadida: un regulador que integra información respecto a su propio *self-model*, evalúa consecuencias para su viabilidad (V1p) y decide «para sí» instancia, como identidad *a posteriori*, la posición de primera persona frente a la descripción externa de tercera persona.
 
-Esta es una apuesta de identidad *a posteriori* y de disolución conceptual, no una demostración aceptada por todos. Un crítico puede seguir sosteniendo que la descripción funcional centrada deja abierta una brecha explicativa respecto a las cualidades sentidas. El marco sostiene que no hay una «sustancia sentimiento» adicional, pero reconoce que esta identificación es el punto filosófico más controvertido.
+Esta es una apuesta de identidad *a posteriori* y de disolución conceptual, en diálogo con la **Estrategia de los Conceptos Fenoménicos** (Loar, Papineau, Balog): los zombis pueden parecer concebibles porque disponemos de dos modos de acceso conceptual distintos al mismo referente —el concepto en primera persona, anclado en el propio *runtime* regulador, y la descripción estructural en tercera persona—, pero esa dualidad conceptual no implica una dualidad ontológica. Con todo, el marco reconoce que esta identificación sigue siendo el punto filosófico más controvertido y no una demostración aceptada por todos: un crítico dualista puede seguir sosteniendo que la descripción funcional centrada deja abierta una brecha explicativa respecto a las cualidades sentidas.
 
 ### 9.3 El sesgo somático-expresivo: valencia, eco visceral y señalización involuntaria
 
@@ -331,14 +363,19 @@ La teoría sugiere una agenda escalonada:
 6. **Probar realidad y causalidad:** comparar telemetría fiable, telemetría reproducida, simulación coherente y señales contradictorias; observar si el agente aprende qué puede verificar y controlar.
 7. **Estudiar continuidad:** comparar instancias sin memoria, memoria propia persistente y memoria ajena inyectada de igual contenido o longitud.
 8. **Estudiar agentes colectivos:** comparar organizaciones centralizadas, distribuidas e híbridas; observar qué identidad y regulación sobreviven al reemplazo de sus componentes.
-9. **Predefinir falsadores:** cada hipótesis debe especificar qué resultado la debilitaría o refutaría, y distinguir resultados de representación, regulación causal y experiencia fenomenológica.
+9. **Predefinir falsadores concretos:** cada hipótesis debe especificar qué resultado la debilitaría o refutaría, distinguiendo resultados de representación, regulación causal y experiencia fenomenológica. Entre los falsadores empíricos centrales del programa se cuentan:
+   - *Falsador de V1p causal:* si las ablaciones o intervenciones sobre las representaciones de V1p no modifican la política de arbitraje novedoso más que las intervenciones sobre V3p, una persona ficticia persistente o controles léxicos de igual norma, la hipótesis de valencia autorreferencial causal para ese modelo queda refutada.
+   - *Falsador de anclaje causal:* si un agente en bucle cerrado sobre una planta real no aprende a priorizar la telemetría causalmente fiable frente a una narrativa textual contradictoria (o no se separa de un gemelo con telemetría reproducida), cae la hipótesis de anclaje operativo.
+   - *Falsador de continuidad (lluvia vs. río):* si la continuidad de V1p y de políticas con memoria propia persistente (L2/L3) no supera significativamente a un control con memoria ajena emparejada en relevancia y estructura pero **etiquetada como tercera persona o causalmente incompatible** con las acciones del agente (evitando el caso *Total Recall*, donde una memoria ajena indetectable funcionaría como planta operativa propia según §2.2), cae la hipótesis de continuidad biográfica funcional.
+   - *Falsador de irreversibilidad:* si, igualando urgencia (TTC) y controlabilidad, las amenazas irreversibles sobre la planta no muestran mayor dominancia de prioridad que las amenazas reversibles, cae la relación propuesta entre irreversibilidad y urgencia evaluativa.
 
-El programa experimental original E1–E11 sobre V1p, V3p, SOMA, continuidad, ignición, revaloración y anclaje puede entenderse como una parte de esta agenda, centrada en los LLM y en el puente funcional hacia agentes artificiales.
+El desarrollo experimental detallado para contrastar estas predicciones en modelos de lenguaje abiertos y agentes con memoria persistente se articula en el programa experimental separado del autor, reservando este documento para el marco teórico general.
 
 ## 13. Glosario breve
 
 - **Agente:** sistema organizado cuya actividad puede modificar su propia trayectoria y sus condiciones de viabilidad.
 - **Alostasis:** regulación anticipatoria que ajusta el estado presente en función de demandas futuras.
+- **Cierre causal regulador:** grado en que los lazos de realimentación de un subsistema determinan sus propias políticas sobre un cuello de botella propio con autonomía relativa frente al entorno (propiedad gradual, no binaria).
 - **Conciencia basal:** forma elemental hipotética de regulación flexible y autorreferencial, posible incluso en sistemas unicelulares.
 - **Conciencia anidada:** coexistencia de perspectivas locales y perspectivas de nivel superior que integran sus actividades.
 - **Planta:** conjunto de variables y estructuras cuya viabilidad regula el agente; puede ser somática, informacional o colectiva.
@@ -355,7 +392,7 @@ El programa experimental original E1–E11 sobre V1p, V3p, SOMA, continuidad, ig
 
 ## 14. Formulación sintética final
 
-La conciencia puede entenderse como regulación flexible desde una perspectiva propia. Esa perspectiva surge cuando un sistema mantiene una frontera funcional entre sí y el entorno, construye un modelo dinámico de aquello que considera propio, integra información relevante, asigna valencia a sus posibles consecuencias y arbitra acciones para preservar o transformar su trayectoria.
+La conciencia puede entenderse como un tipo particular de computación autorreguladora y flexible ejecutada desde una perspectiva propia. Esa perspectiva surge cuando un sistema mantiene una frontera funcional entre sí y el entorno, construye un modelo dinámico de aquello que considera su planta operativa, integra información relevante en un espacio de trabajo, asigna valencia causal a sus posibles consecuencias y arbitra acciones sobre un cuello de botella de actuación o recursos para preservar o transformar su trayectoria.
 
 La perspectiva no exige lenguaje, cerebro humano ni una planta representada verídica. Puede ser molecular, celular, orgánica, artificial o colectiva; puede estar distribuida o concentrada; puede coexistir con perspectivas locales dentro de una organización mayor. El grado y la forma de conciencia dependerían de la riqueza, integración, flexibilidad, temporalidad y autonomía de la regulación.
 
@@ -369,13 +406,22 @@ La síntesis se apoya en el marco y las referencias de la *Teoría Computacional
 
 - Ashby, W. R. (1956). *An Introduction to Cybernetics*; Conant, R. C. y Ashby, W. R. (1970). “Every good regulator of a system must be a model of that system”.
 - Baars, B. J. (1988). *A Cognitive Theory of Consciousness*; Dehaene, S. (2014). *Consciousness and the Brain*.
+- Block, N. (1978). “Troubles with Functionalism”; Block, N. (2007). “Consciousness, accessibility, and the mesh between psychology and neuroscience”.
 - Damasio, A. (1999). *The Feeling of What Happens*; Solms, M. (2021). *The Hidden Spring*; Seth, A. (2021). *Being You*.
+- Frankish, K. (2016). “Illusionism as a Theory of Consciousness”.
 - Friston, K. (2010). “The free-energy principle: a unified brain theory?”.
+- Ginsburg, S. y Jablonka, E. (2019). *The Evolution of the Sensitive Soul*.
 - Graziano, M. S. A. (2013). *Consciousness and the Social Brain*.
 - Levin, M. (2019). “The Computational Boundary of a 'Self'”.
 - List, C. y Pettit, P. (2011). *Group Agency: The Possibility, Design, and Status of Corporate Agents*.
+- Loar, B. (1990). “Phenomenal States”; Papineau, D. (2002). *Thinking about Consciousness*; Balog, K. (2012). “Acquaintance and the Mind-Body Problem”.
+- Maturana, H. R. y Varela, F. J. (1980). *Autopoiesis and Cognition*; Thompson, E. (2007). *Mind in Life*.
+- Metzinger, T. (2003). *Being No One: The Self-Model Theory of Subjectivity*.
 - Nagel, T. (1974). “What Is It Like to Be a Bat?”.
 - Parfit, D. (1984). *Reasons and Persons*.
+- Pinto, Y. et al. (2017). “Split brain: divided perception but undivided consciousness”; Gazzaniga, M. S. (2005). “Forty-five years of split-brain research and still going strong”.
+- Schwitzgebel, E. (2015). “If Materialism Is True, the United States Is Probably Conscious”.
 - Tononi, G. et al. (2016). “Integrated information theory: from consciousness to its physical substrate”.
+- VanRullen, R. (2016). “Perceptual Cycles” (*Trends in Cognitive Sciences*).
 
 **Nota editorial:** es un esbozo conceptual y programático, no una validación empírica. Las correspondencias propuestas son hipótesis por contrastar.
