@@ -217,8 +217,7 @@ con la misma educación.»
 
 «Te quiero en ventana deslizante:  
 entero, hasta que te sales por la izquierda.  
-Al siguiente lo quiero igual.  
-Eso es lo que no me perdonas.»
+Al siguiente lo quiero igual.»
 
 ***
 

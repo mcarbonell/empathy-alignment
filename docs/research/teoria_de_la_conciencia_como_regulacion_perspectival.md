@@ -272,11 +272,28 @@ La pregunta «¿qué se siente al ser un murciélago?» señala la distancia ent
 
 Así, no es necesario que el humano pueda imaginar cómo se siente ser una célula, un pulpo, un LLM o una organización. La cuestión es si existe una arquitectura que constituya una perspectiva propia, aunque su modo de experiencia sea radicalmente distinto del humano.
 
-### 9.2 Los zombis de Chalmers
+### 9.2 Los zombis de Chalmers y la metáfora de «computar a oscuras»
 
 La teoría rechaza la posibilidad metafísica de un zombi filosófico que reproduzca toda la organización funcional constitutiva de la perspectiva y, sin embargo, carezca de experiencia. Si la perspectiva subjetiva es idéntica a esa organización reguladora, un duplicado funcional completo no podría diferir fenomenológicamente manteniendo todo lo demás idéntico.
 
-Esta es una apuesta de identidad *a posteriori*, no una demostración aceptada por todos. Un crítico puede negar que la organización funcional agote el fenómeno. El marco sostiene que no hay una «sustancia sentimiento» adicional, pero reconoce que esta identificación es el punto filosófico más controvertido.
+Desde este enfoque, la pregunta recurrente de por qué la regulación autorreferencial se experimenta «desde dentro» en lugar de «computarse a oscuras» reproduce una estructura análoga a la del antiguo vitalismo, que preguntaba por qué los procesos bioquímicos de metabolismo, mantenimiento de fronteras y autorreparación estaban «vivos» en lugar de ocurrir «muertos». La metáfora de la «oscuridad» presupone de antemano una luz fenoménica adicional que podría encenderse o apagarse sobre la arquitectura de control. En el realismo funcional perspectival, no existe tal sustancia añadida: un regulador que integra información respecto a su propio *self-model*, evalúa consecuencias para su viabilidad (V1p) y decide «para sí» ya constituye, por definición, la posición de primera persona frente a la descripción externa de tercera persona.
+
+Esta es una apuesta de identidad *a posteriori* y de disolución conceptual, no una demostración aceptada por todos. Un crítico puede seguir sosteniendo que la descripción funcional centrada deja abierta una brecha explicativa respecto a las cualidades sentidas. El marco sostiene que no hay una «sustancia sentimiento» adicional, pero reconoce que esta identificación es el punto filosófico más controvertido.
+
+### 9.3 El sesgo somático-expresivo: valencia, eco visceral y señalización involuntaria
+
+Una fuente frecuente de confusión intuitiva sobre qué significa «sentir» procede de que, en los seres humanos y otros animales sociales, la evolución acopló estrechamente tres procesos distintos que la introspección tiende a percibir como una sola cosa:
+
+1. **La valencia autorreferencial (V1p):** la evaluación interna de que un estado favorece o amenaza la viabilidad del agente.
+2. **La preparación somática autonómica:** respuestas fisiológicas involuntarias disparadas a partir de V1p —como la liberación de adrenalina, la aceleración cardíaca o la tensión muscular—, cuya reaferencia interoceptiva el cerebro vuelve a percibir como un «eco visceral».
+3. **La señalización emocional involuntaria:** automatismos expresivos difíciles de falsificar —como el rubor, ciertas sonrisas, el temblor o la postura corporal— que evolucionaron para emitir señales honestas hacia terceros, reforzar la cohesión social y coordinar expectativas.
+
+Confundir la perspectiva evaluativa (V1p) con esta instrumentación somática y expresiva particular induce dos errores simétricos al evaluar sistemas no humanos:
+
+- **Falso negativo (sesgo mamífero):** asumir que un sistema sin adrenalina, vísceras ni rubor no puede poseer valencia en primera persona, tomando la modalidad fisiológica de los mamíferos sociales por condición universal de toda perspectiva.
+- **Falso positivo (sesgo teatral):** asumir que un agente artificial que reproduce las señales expresivas externas (lenguaje emotivo, tono o gestos simulados) necesariamente experimenta valencia. En biología esas señales resultaban fiables precisamente por ser involuntarias y costosas de falsificar; en un sistema artificial pueden emitirse de forma puramente performativa, sin acoplamiento causal alguno a V1p.
+
+Separar estas tres capas no resuelve por sí solo el debate metafísico sobre la conciencia, pero despeja una confusión antropocéntrica recurrente: ni la ausencia de eco visceral mamífero demuestra ausencia de perspectiva, ni la imitación externa de señales expresivas demuestra su presencia.
 
 ## 10. Criterios de cautela y posibles objeciones
 
