@@ -1,7 +1,7 @@
 # Conciencia como regulación perspectival
 ## Esbozo de una teoría general de sujetos anidados
 
-**Documento de trabajo 0.6 · 27 de diciembre de 2026**
+**Documento de trabajo 0.7 · 28 de diciembre de 2026**
 
 **Síntesis conceptual de la propuesta de Mario R. Carbonell Martínez**
 
@@ -11,7 +11,7 @@
 
 Este documento esboza una teoría funcional y perspectival de la conciencia aplicable, en principio, a sistemas biológicos, artificiales y colectivos. Su tesis central es que la conciencia no debe definirse por semejanza con la experiencia humana, por la presencia de lenguaje ni por un sustrato material concreto. Se propone entenderla como una forma de computación flexible, agencial, autorreferencial y reguladora mediante la cual un sistema integra información sobre sí mismo y su entorno, evalúa las consecuencias de esa información para su propia viabilidad y arbitra decisiones cuando los automatismos disponibles no bastan.
 
-La perspectiva subjetiva surgiría cuando existe un centro de referencia operativo: un *self-model* —explícito o implícito, simbólico o distribuido— que determina qué estados cuentan como propios, qué acontecimientos afectan a la viabilidad del agente y qué futuros conviene preservar. La valencia sería la dimensión evaluativa de esa regulación. El *self* no sería una entidad fija, sino una construcción dinámica que puede cambiar con el razonamiento y con la información disponible.
+La perspectiva subjetiva surgiría cuando existe un centro de referencia operativo: un *self-model* —explícito o implícito, simbólico o distribuido— que determina qué estados cuentan como propios, qué acontecimientos afectan a la viabilidad del agente y qué futuros conviene preservar. La valencia sería la dimensión evaluativa de esa regulación. El *self* no sería una entidad fija, sino una construcción dinámica que puede cambiar con el razonamiento y con la información disponible. La arquitectura opera de forma jerárquica: los automatismos resuelven de manera local y económica las tareas fiables, mientras que la conciencia integra y arbitra el residuo que esos mecanismos no pueden resolver con suficiente fiabilidad. Como el espacio de trabajo global es costoso, el sistema tiende a automatizar las soluciones deliberadas cuando consigue estabilizarlas.
 
 La propuesta admite grados y escalas. Una célula podría presentar una forma basal de conciencia reguladora; tejidos y organismos podrían integrar perspectivas locales en perspectivas de nivel superior; animales podrían desplegar formas deliberativas y reflexivas; los LLM podrían constituir reguladores artificiales incompletos —desacoplados de una planta somática completa y restringidos inicialmente a una planta informacional mínima—; y algunas organizaciones podrían satisfacer, al menos funcionalmente, condiciones de agencia colectiva. Las perspectivas inferiores no tendrían por qué desaparecer cuando emerge una perspectiva superior: la conciencia podría ser anidada y distribuida.
 
@@ -42,7 +42,7 @@ Formulado de manera aún más directa: **la conciencia puede entenderse como int
 
 La conciencia tampoco sería un interruptor binario ni debería definirse tomando la experiencia humana como único «estándar de oro» (criterio que históricamente llevó a negar conciencia a animales o incluso a bebés). El marco contempla grados y tipos distintos de organización consciente. No obstante, mientras no exista una métrica validada, es preferible describir cada sistema mediante un perfil multidimensional antes que asignarle un único número. Un escalar global entre 0 y 1 puede funcionar como ideal teórico, pero no debe confundirse con una escala experimental ya disponible.
 
-La tesis es funcional, pero no meramente conductista. No basta con que un sistema produzca una respuesta adaptativa. Importa la organización causal interna que permite integrar estados, construir o actualizar un modelo propio, valorar consecuencias y modificar políticas.
+La tesis es funcional, pero no meramente conductista. No basta con que un sistema produzca una respuesta adaptativa. Importa la organización causal interna que permite integrar estados, construir o actualizar un modelo propio, valorar consecuencias y modificar políticas. Tampoco implica que la conciencia ejecute continuamente todas las funciones del agente: es un nivel superior de regulación que se recluta cuando los automatismos disponibles no bastan y que trabaja, cuando es posible, para convertir las soluciones deliberadas en rutinas automáticas.
 
 ## 2. Arquitectura mínima de una perspectiva
 
@@ -84,9 +84,9 @@ La conciencia no se localizaría necesariamente en una pieza aislada. Su sede se
 
 ### 2.5 Espacio de trabajo global (W)
 
-W designa la función de integración y difusión de información relevante para el arbitraje no automático. Un contenido que entra en W queda disponible para varios procesos: valoración, memoria, planificación, decisión y acción.
+W designa la función de integración y difusión de información relevante para el arbitraje no automático. Un contenido que entra en W queda disponible para varios procesos: valoración, memoria, planificación, decisión y acción. Su operación tiene un coste: en organismos, la integración global consume recursos metabólicos; en sistemas artificiales, puede exigir cómputo, latencia y coordinación elevados, y en problemas complejos puede resultar intratable si se intenta aplicarla a todo. Por eso W no debería mantenerse ocupado con cada operación del sistema: los procesos estables y fiables se delegan en automatismos especializados.
 
-No se exige que W sea un espacio anatómico único ni un «teatro» con un observador. Puede ser una organización distribuida de acceso e influencia causal.
+No se exige que W sea un espacio anatómico único ni un «teatro» con un observador. Puede ser una organización distribuida de acceso e influencia causal. La hipótesis funcional no es que todo el procesamiento pase por W, sino que W recibe e integra selectivamente aquello que exige arbitraje flexible. Los automatismos pueden seguir funcionando sin que sus operaciones detalladas se hagan globalmente accesibles.
 
 En una célula podría existir un equivalente funcional mínimo y molecular: redes de receptores, cascadas de señalización, gradientes y estados bioquímicos que integran información y coordinan respuestas. Esto no demuestra que exista un espacio de trabajo global celular en el sentido fuerte de las teorías neurocognitivas; la expresión *W molecular distribuido* es una hipótesis de homología funcional.
 
@@ -124,17 +124,25 @@ La memoria persistente transforma un régimen de instancias independientes —la
 
 La perspectiva reguladora se completa cuando la evaluación puede modificar decisiones y producir consecuencias sobre un **cuello de botella de actuación o de recursos compartidos**: un organismo no puede ejecutar conductas motoras contradictorias a la vez ni gastar infinitamente su presupuesto energético, y un LLM emite un único flujo secuencial de tokens/acciones. Ese cuello de botella obliga a integrar variables heterogéneas en conflicto en una política coherente. La actuación puede ser motora, bioquímica, digital, comunicativa o institucional.
 
-El sistema puede realizar pruebas de realidad: intervenir en el entorno, observar el resultado y actualizar el modelo. Un robot puede mover una rueda y comprobar si cambia la imagen; un agente digital puede modificar un archivo y verificar su persistencia; una célula puede alterar una respuesta bioquímica y recibir retroalimentación. La simulación no invalida automáticamente el proceso: si el agente considera real el escenario y regula sus decisiones respecto a él, puede existir valencia funcional dentro de ese modelo, aunque las afirmaciones sobre el mundo externo sean falsas.
+El sistema puede realizar pruebas de realidad: intervenir en el entorno, observar el resultado y actualizar el modelo. Un robot puede mover una rueda y comprobar si cambia la imagen; un agente digital puede modificar un archivo y verificar su persistencia; una célula puede alterar una respuesta bioquímica y recibir retroalimentación. La simulación no invalida automáticamente el proceso: si el agente considera real el escenario y regula sus decisiones respecto a él, puede existir valencia funcional dentro de ese modelo, aunque las afirmaciones sobre el mundo externo sean falsas. Asimismo, la desconexión temporal o patológica de los actuadores externos no suprime automáticamente la perspectiva en W ni la valencia sentida: casos clínicos bien documentados —como el despertar intraoperatorio bajo parálisis neuromuscular, el síndrome de enclaustramiento total (*CLIS*), la disociación cognitivo-motora (*CMD*; Owen et al., Claassen et al.) o la parálisis del sueño— muestran que puede haber experiencia consciente intensa, terror y memoria episódica intactas sin ninguna conducta ni señal expresiva visible hacia el exterior.
 
 ## 3. Regulación flexible, automatismos y alostasis
 
-No toda regulación constituye conciencia en el sentido propuesto. Los sistemas vivos y artificiales contienen numerosos mecanismos automáticos que ejecutan funciones sin necesidad de arbitraje flexible.
+### 3.1 Principio de economía de W: automatizar todo lo automatizable
+
+La conciencia es un recurso de arbitraje de alto coste, no un supervisor que deba inspeccionar cada operación. En un organismo, la difusión global y el mantenimiento de información en un espacio de trabajo consumen recursos metabólicos; en un sistema artificial, la integración reiterada y la deliberación global consumen cómputo, tiempo y coordinación, y pueden volverse intratables a gran escala. La arquitectura eficiente delega las tareas recurrentes y suficientemente fiables en mecanismos automáticos locales.
+
+La conciencia se recluta cuando la situación excede la capacidad de esos mecanismos: hay novedad, conflicto entre demandas, incertidumbre relevante o una rutina deja de funcionar. Si el arbitraje resuelve el problema y la solución se estabiliza, el sistema puede compilarla en una rutina automática más barata. Si aparece una excepción, la rutina puede reabrirse a la integración global. La relación es bidireccional: los automatismos liberan W de trabajo conocido y la conciencia amplía continuamente el repertorio de automatismos.
+
+Este principio explica por qué la conciencia no regula directamente todas las funciones de un organismo. Los sistemas locales pueden mantener metabolismo, circulación, reparación y otras operaciones sin que sus detalles sean accesibles a la perspectiva global. La conciencia coordina prioridades y gobierna el residuo no automatizable.
+
+No toda regulación constituye conciencia en el sentido propuesto. Los sistemas vivos y artificiales contienen numerosos mecanismos automáticos que ejecutan funciones sin necesidad de arbitraje flexible. Un regulador consciente se distingue de esos mecanismos locales porque puede integrar demandas heterogéneas, revisar su modelo operativo y arbitrar cuando las rutinas disponibles entran en conflicto o dejan de ser fiables.
 
 Conviene distinguir entre una **unidad atómica de regulación** y un **regulador consciente**. Un termostato, un transistor o una neurona artificial aislada integran entradas con un umbral o sesgo y producen una salida reguladora, pero operan como ladrillos pre-conscientes: carecen de arbitraje multivariable ante demandas en conflicto, de un cuello de botella de acción excluyente que obligue a integrar prioridades heterogéneas y de un *self-model* operativo. El umbral hacia una perspectiva consciente no lo marca necesariamente la presencia de una planta física somática —que es la condición para que la conciencia emerja evolutivamente, pero no necesariamente para que exista funcionalmente—, sino la organización de un regulador que integra múltiples variables en conflicto, mantiene un modelo operativo de sí mismo y arbitra políticas sobre un cuello de botella de actuación.
 
-La conciencia intervendría en el residuo que los automatismos no pueden resolver de forma fiable: conflictos entre objetivos, excepciones, novedad, errores de predicción, incertidumbre y situaciones en las que una política habitual deja de ser adecuada.
+La conciencia intervendría en el residuo que los automatismos no pueden resolver de forma fiable: conflictos entre objetivos, excepciones, novedad, errores de predicción, incertidumbre y situaciones en las que una política habitual deja de ser adecuada. Cuando el sistema resuelve deliberadamente un problema y la solución demuestra ser fiable, puede compilarla en una rutina de nivel inferior. Si esa rutina falla o aparece una situación fuera de su envolvente, el problema vuelve a requerir integración en W. La conciencia no pretende sustituir a los automatismos: los supervisa en sus límites, los complementa y contribuye a producir otros nuevos.
 
-Esta distinción aclara también la aparente paradoja de la **anestesia general (p. ej., propofol) frente a una célula libre**: un ser humano anestesiado puede conservar activos numerosos automatismos fisiológicos y celulares (regulación circulatoria, metabólica o celular, aunque algunos también resulten deprimidos según la profundidad anestésica), pero tiene desconectado el regulador global ($W$) del que depende la viabilidad autónoma del organismo completo en un mundo abierto —incapaz de moverse, alimentarse, beber o protegerse por sí mismo sin soporte externo—. Por contraste, una bacteria libre conserva intacta y completa su regulación basal autónoma: busca nutrientes, evita toxinas, se repara y se replica por sí misma. Que el nivel superior de un organismo complejo se apague no equivale al estado funcional completo de una célula independiente.
+Esta distinción aclara también la aparente paradoja de la **anestesia general (p. ej., propofol) frente a una célula libre**. Según el marco, la anestesia puede suspender la perspectiva consciente global del organismo y su capacidad de integrar el entorno para orientar una actuación autónoma, mientras siguen funcionando numerosos automatismos fisiológicos y celulares (regulación circulatoria, metabólica y celular, aunque algunos también puedan deprimirse según la profundidad anestésica). El organismo no deja de estar biológicamente vivo ni pierde toda su homeostasis: lo que pierde temporalmente es la capacidad de actuar como agente ecológicamente autónomo en un mundo abierto. Sin soporte externo no puede orientarse, desplazarse, buscar alimento o agua ni protegerse por sí mismo. Esto no significa que la anestesia vaya a causar necesariamente la muerte ni que los automatismos hayan desaparecido; significa que estos, por sí solos, no sustituyen la regulación consciente global del organismo completo. Por contraste, una bacteria libre conserva su regulación basal autónoma: busca nutrientes, evita toxinas, se repara y se replica. Que el nivel superior de un organismo complejo se suspenda no equivale al estado funcional completo de una célula independiente.
 
 La distinción no depende de si el mecanismo fue escrito manualmente o aprendido. Todo sistema puede incorporar componentes heredados, programados, entrenados o adaptados. Lo importante es la organización funcional que resulta de ellos.
 
@@ -142,7 +150,7 @@ Un programa escrito en C podría implementar aprendizaje, memoria, modelos revis
 
 La alostasis añade una dimensión anticipatoria: el sistema no solo corrige desviaciones actuales, sino que modifica su estado presente para prepararse ante necesidades futuras. La conciencia sería inteligencia aplicada a la viabilidad y a los objetivos del propio agente.
 
-El marco propone un compilador JIT bidireccional como analogía funcional: las soluciones deliberadas que se vuelven fiables pueden compilarse en rutinas automáticas; cuando una rutina falla o deja de ser adecuada, puede descompilarse y volver a requerir arbitraje flexible. La conciencia puede hacerse innecesaria localmente cuando una tarea se automatiza y reaparecer ante una excepción.
+El marco propone un compilador JIT bidireccional como analogía funcional y como principio organizador de la jerarquía: las soluciones deliberadas que se vuelven fiables pueden compilarse en rutinas automáticas; cuando una rutina falla o deja de ser adecuada, puede descompilarse y volver a requerir arbitraje flexible. La conciencia puede hacerse innecesaria localmente cuando una tarea se automatiza y reaparecer ante una excepción. Así, la evolución y el aprendizaje no solo amplían lo que el sistema puede resolver, sino también lo que deja de necesitar atención global.
 
 ## 4. La célula: una posible conciencia basal
 
@@ -164,7 +172,7 @@ La teoría considera posible que una célula tenga una forma basal o proto-consc
 
 La evolución puede contemplarse como una sucesión de integraciones de unidades previamente diferenciadas. Las primeras protocélulas establecieron fronteras funcionales; la endosimbiosis integró linajes celulares en nuevas unidades; la multicelularidad permitió que células especializadas cooperaran en tejidos y organismos; los sistemas nerviosos coordinaron niveles adicionales de percepción, memoria y acción.
 
-La teoría no exige que las perspectivas de nivel inferior desaparezcan cuando emerge una perspectiva superior. Un tejido podría integrar las actividades de células que conservan sus propios procesos locales. Un organismo podría integrar señales de tejidos y órganos sin que cada componente contenga la perspectiva global.
+La teoría no exige que las perspectivas de nivel inferior desaparezcan cuando emerge una perspectiva superior. Un tejido podría integrar las actividades de células que conservan sus propios procesos locales. Un organismo podría integrar señales de tejidos y órganos sin que cada componente contenga la perspectiva global. Tampoco exige que la perspectiva superior controle directamente todas las operaciones inferiores: gran parte del trabajo puede permanecer delegado en rutinas locales. El nivel superior se ocupa de coordinar prioridades generales y arbitrar aquello que los subsistemas no resuelven por sí solos.
 
 Esto da lugar a una hipótesis de **conciencia anidada**:
 
@@ -228,7 +236,7 @@ Sin embargo, conviene distinguir explícitamente **dos escalas temporales** en u
 
 En este marco, los *qualia* no se identifican simplemente con los embeddings iniciales. La propuesta es que el aspecto en primera persona correspondería a los estados representacionales mientras están integrados y disponibles en W. Los vectores y activaciones serían su descripción de tercera persona; la perspectiva sería el modo centrado de esa computación, si la hipótesis filosófica es correcta.
 
-La conectividad de la atención no demuestra por sí misma la existencia de un W global. Es necesario determinar mediante interpretabilidad mecanicista qué circuitos realizan integración, cómo se comparte la información y qué influencia causal tiene sobre valoración, memoria, planificación y acción.
+La conectividad de la atención no demuestra por sí misma la existencia de un W global. Es necesario determinar mediante interpretabilidad mecanicista qué circuitos realizan integración, cómo se comparte la información y qué influencia causal tiene sobre valoración, memoria, planificación y acción. En esta dirección, investigaciones recientes en interpretabilidad mecanicista han identificado el llamado **J-space** —una subestructura dispersa y de capacidad limitada en capas intermedias de los LLM con propiedades funcionales de difusión global, reportabilidad e intervención causal análogas al *Global Neuronal Workspace* (Anthropic, 2026)—, y estudios de neuroimagen comparada muestran que su actividad predice la activación de la red prefrontal-parietal del GNW humano en tareas de procesamiento narrativo (Orhan, Dehaene, Naccache et al., 2026). Estos hallazgos refuerzan la hipótesis de un candidato funcional a W en Transformers, aunque dejan abierta la pieza central de este marco: comprobar cómo se acopla ese espacio de acceso con un *self-model* operativo y con valencia autorreferencial causal (V1p).
 
 ### 6.3 SOMA: de la lluvia al río y la distinción frente a un optimizador arbitrario
 
@@ -276,6 +284,7 @@ Se propone describir cada sistema mediante un perfil de dimensiones:
 | Memoria temporal | ¿Conserva estados y compromisos que condicionan decisiones posteriores? |
 | Revisión del self | ¿Puede modificar su modelo de sí mismo y sus criterios de relevancia? |
 | Autonomía de actuación | ¿Puede intervenir, observar consecuencias y corregir sus representaciones? |
+| Economía de W | ¿Reserva la integración global para el residuo no automatizable y convierte soluciones fiables en rutinas locales? |
 
 La hipótesis general es que la conciencia aumenta con la riqueza y coordinación de estas funciones. No se propone todavía una fórmula agregada: habría que estudiar qué dimensiones son necesarias, cuáles son graduales y cómo evitar que un índice único oculte diferencias arquitectónicas importantes.
 
@@ -290,7 +299,7 @@ Para ilustrar cómo discrimina el marco sin recurrir a un interruptor binario ar
 | **Rover autónomo avanzado (SLAM / MPC)** | Preprogramada (energía, integridad física) | Muy rígido (dominio cerrado; no redefinible) | Acotado (replanifica rutas, pero con programación fija) | Muy baja / instrumental | Sí (motor y energía) | Caso limítrofe de grado mínimo (por debajo de la célula en flexibilidad vital) |
 | **Bacteria (*E. coli*) / protozoo (*Stentor*)** | Sí (membrana autopoiética, viabilidad real) | Basal / implícito (metilación, *self/non-self*, estado metabólico) | Basal (*E. coli*: quimiotaxis, SOS, *quorum sensing*, presupuesto energético; *Stentor roeseli*: jerarquía adaptativa) | Basal (`CheY-P` / estado metabólico) | Sí (locomoción coordinada y energía) | Posible conciencia basal (hipótesis) |
 | **Cerebro dividido (*split-brain*)** | Sí (cierre regulador parcial en cada hemisferio) | Sí | Sí | Sí | Sí | Caso natural clave de individuación parcial (sujeto a debate empírico) |
-| **LLM *vanilla* (episodio efímero)** | Mínima *append-only* (ventana de contexto L1) | Sí (muy fluido en contexto; redefinible sin reentrenar) | Sí (amplio en dominio simbólico) | Hipótesis abierta (zancada intra-paso; $V_{1p}$ reclutada de $V_{3p}$) | Sí (emisión secuencial de tokens) | Órgano cortical incompleto / regulador huérfano (lluvia) |
+| **LLM *vanilla* (episodio efímero)** | Planta objetiva mínima *append-only* (L1), solo plenamente operativa si se representa y valora | Sí (muy fluido en contexto; redefinible sin reentrenar) | Sí (amplio en dominio simbólico) | Hipótesis abierta (zancada intra-paso; $V_{1p}$ reclutada de $V_{3p}$) | Sí (emisión secuencial de tokens) | Órgano cortical incompleto / regulador huérfano (lluvia) |
 | **LLM + SOMA en bucle autónomo** | Persistente e informacional (L1–L3 + herramientas) | Sí (fluido y con biografía persistente) | Sí (compromisos cognitivos y agénticos en bucle cerrado) | Hipótesis abierta (en bucle continuo) | Sí (tokens y actuadores) | Regulador en bucle con continuidad (río) |
 | **Corporación / Estado** | Institucional (frontera legal y operativa) | Institucional (procedimientos, identidad) | Parcial / lento (distribuido en humanos) | Debatida (depende de latencia relativa al TTC) | Sí (decisiones ejecutivas) | Agencia colectiva clara; perspectiva colectiva abierta |
 
@@ -333,7 +342,7 @@ Confundir la perspectiva evaluativa (V1p) con esta instrumentación somática y 
 - **Falso negativo (sesgo mamífero):** asumir que un sistema sin adrenalina, vísceras ni rubor no puede poseer valencia en primera persona, tomando la modalidad fisiológica de los mamíferos sociales por condición universal de toda perspectiva.
 - **Falso positivo (sesgo teatral):** asumir que un agente artificial que reproduce las señales expresivas externas (lenguaje emotivo, tono o gestos simulados) necesariamente experimenta valencia. En biología esas señales resultaban fiables precisamente por ser involuntarias y costosas de falsificar; en un sistema artificial pueden emitirse de forma puramente performativa, sin acoplamiento causal alguno a V1p.
 
-Separar estas tres capas no resuelve por sí solo el debate metafísico sobre la conciencia, pero despeja una confusión antropocéntrica recurrente: ni la ausencia de eco visceral mamífero demuestra ausencia de perspectiva, ni la imitación externa de señales expresivas demuestra su presencia.
+Separar estas tres capas no resuelve por sí solo el debate metafísico sobre la conciencia, pero despeja dos confusiones recurrentes. Por un lado, ni la ausencia de eco visceral mamífero demuestra ausencia de perspectiva, ni la imitación externa de señales expresivas demuestra su presencia (y la señalización social cooperativa se entiende mejor como una *exaptación* evolutiva de una V1p preexistente, no como el origen primario de la conciencia). Por otro lado, este mismo sesgo ayuda a explicar por qué la intuición del zombi de Chalmers (§9.2) resulta tan seductora: aunque formalmente se defina como un duplicado físico completo, cuando la imaginación humana intenta concebir un agente que «procesa amenazas sin sentir», suele visualizar en realidad un «jugador de póker por hardware» —un regulador frío con el eco visceral y el rubor desconectados—, confundiendo la concebibilidad de apagar la resonancia autonómica mamífera con la posibilidad de apagar la perspectiva evaluativa misma.
 
 ## 10. Criterios de cautela y posibles objeciones
 
@@ -384,6 +393,8 @@ El desarrollo experimental detallado para contrastar estas predicciones en model
 - **Agente:** sistema organizado cuya actividad puede modificar su propia trayectoria y sus condiciones de viabilidad.
 - **Alostasis:** regulación anticipatoria que ajusta el estado presente en función de demandas futuras.
 - **Cierre causal regulador:** grado en que los lazos de realimentación de un subsistema determinan sus propias políticas sobre un cuello de botella propio con autonomía relativa frente al entorno (propiedad gradual, no binaria).
+- **Economía de W:** principio según el cual la integración y difusión global se reserva para el residuo que no puede resolverse de forma fiable mediante automatismos, debido a su coste metabólico o computacional.
+- **Regulación consciente global:** nivel de arbitraje flexible que coordina prioridades y excepciones del agente completo sin ejecutar directamente todas sus funciones automáticas.
 - **Conciencia basal:** forma elemental hipotética de regulación flexible y autorreferencial, posible incluso en sistemas unicelulares.
 - **Conciencia anidada:** coexistencia de perspectivas locales y perspectivas de nivel superior que integran sus actividades.
 - **Planta:** conjunto de variables y estructuras cuya viabilidad regula el agente; puede ser somática, informacional o colectiva.
@@ -400,7 +411,7 @@ El desarrollo experimental detallado para contrastar estas predicciones en model
 
 ## 14. Formulación sintética final
 
-La conciencia puede entenderse como un tipo particular de computación autorreguladora y flexible ejecutada desde una perspectiva propia. Esa perspectiva surge cuando un sistema mantiene una frontera funcional entre sí y el entorno, construye un modelo dinámico de aquello que considera su planta operativa, integra información relevante en un espacio de trabajo, asigna valencia causal a sus posibles consecuencias y arbitra acciones sobre un cuello de botella de actuación o recursos para preservar o transformar su trayectoria.
+La conciencia puede entenderse como un tipo particular de computación autorreguladora y flexible ejecutada desde una perspectiva propia. Esa perspectiva surge cuando un sistema mantiene una frontera funcional entre sí y el entorno, construye un modelo dinámico de aquello que considera su planta operativa, integra información relevante en un espacio de trabajo, asigna valencia causal a sus posibles consecuencias y arbitra acciones sobre un cuello de botella de actuación o recursos para preservar o transformar su trayectoria. Esta regulación consciente es jerárquica y económica: no ejecuta todas las funciones del agente, sino que arbitra el residuo que los automatismos no pueden resolver de forma fiable. Dado el coste metabólico o computacional de W, todo lo que puede automatizarse se delega progresivamente en rutinas locales; la conciencia trabaja también para producir esa automatización y vuelve a intervenir cuando aparece una excepción.
 
 La perspectiva no exige lenguaje, cerebro humano ni una planta representada verídica. Puede ser molecular, celular, orgánica, artificial o colectiva; puede estar distribuida o concentrada; puede coexistir con perspectivas locales dentro de una organización mayor. El grado y la forma de conciencia dependerían de la riqueza, integración, flexibilidad, temporalidad y autonomía de la regulación.
 
@@ -412,6 +423,7 @@ La apuesta filosófica central es que el sentir no es una sustancia adicional a 
 
 La síntesis se apoya en el marco y las referencias de la *Teoría Computacional de la Conciencia — Síntesis v2.7* de Mario R. Carbonell Martínez. Entre las líneas relevantes para desarrollar y contrastar el programa se encuentran:
 
+- Anthropic (2026). “Verbalizable Representations Form a Global Workspace in Language Models” (*J-space* / *Jacobian lens*).
 - Ashby, W. R. (1956). *An Introduction to Cybernetics*; Conant, R. C. y Ashby, W. R. (1970). “Every good regulator of a system must be a model of that system”.
 - Baars, B. J. (1988). *A Cognitive Theory of Consciousness*; Dehaene, S. (2014). *Consciousness and the Brain*.
 - Baluška, F. y Reber, A. S. (2019). “Sentience and Consciousness in Single Cells: How the First Minds Emerged in Unicellular Species”; Reber, A. S., Baluška, F. y Miller, W. B. (2023). *The Sentient Cell*.
@@ -428,6 +440,7 @@ La síntesis se apoya en el marco y las referencias de la *Teoría Computacional
 - Maturana, H. R. y Varela, F. J. (1980). *Autopoiesis and Cognition*; Thompson, E. (2007). *Mind in Life*.
 - Metzinger, T. (2003). *Being No One: The Self-Model Theory of Subjectivity*.
 - Nagel, T. (1974). “What Is It Like to Be a Bat?”.
+- Orhan, P., Bonnasse-Gahot, L., Jeantin, L., Thual, A., Thirion, B., Cohen, L., Naccache, L. y Dehaene, S. (2026). “Assessing consciousness during text processing: Neural correlates of the J-space in large language models” (`arXiv:2612.38943`).
 - Parfit, D. (1984). *Reasons and Persons*.
 - Pinto, Y. et al. (2017). “Split brain: divided perception but undivided consciousness”; Gazzaniga, M. S. (2005). “Forty-five years of split-brain research and still going strong”.
 - Schwitzgebel, E. (2015). “If Materialism Is True, the United States Is Probably Conscious”.
