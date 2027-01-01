@@ -707,8 +707,3 @@ Si eso era un barco,
 ya navegó.  
 Si era agua,  
 sigue en tus manos.»
-
-
----
-
-¿Te ha gustado?
